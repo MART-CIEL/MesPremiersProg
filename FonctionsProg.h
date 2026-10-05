@@ -1,5 +1,9 @@
 #pragma once
 #include <iostream>
+#include <iomanip>
+#include <stdio.h>
+#include <stdlib.h>
+#include <cstdlib>
 
 void AbonnementTel();
 

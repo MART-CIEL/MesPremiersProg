@@ -10,11 +10,6 @@
 // une fois le programme fermé propose de relancez un programe, sinon réponse = non alors remerciment et fermeture du programme.
 //*****************************************************************Descriptif********************************************************************************************************
 
-#include <iostream>
-#include <stdio.h>
-#include <stdlib.h>
-#include <string>
-#include <cctype>
 #include "FonctionsProg.h"
 
 using namespace std;
@@ -31,17 +26,15 @@ int   main() {
 		break;
 	case 2: CalculCaisse();
 		break;
-	case 1: AbonnementTel();
+	case 3: AffichageCodeASCII();
 		break;
-	case 1: AbonnementTel();
+	case 4: TableASCII();
 		break;
-	case 1: AbonnementTel();
+	case 5: TailleVariable();
 		break;
-	case 1: AbonnementTel();
+	case 6: JeuDevinette();
 		break;
-	case 1: AbonnementTel();
-		break;
-	case 1: AbonnementTel();
+	case 7: TriangleEtoiles();
 		break;
 	}
 }
