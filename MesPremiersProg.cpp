@@ -15,6 +15,7 @@
 #include <stdlib.h>
 #include <string>
 #include <cctype>
+#include "FonctionsProg.h"
 
 using namespace std;
 
@@ -25,5 +26,22 @@ int   main() {
 	cout << "1\n" << "2\n" << "3\n" << "4\n" << "5\n" << "6\n" << "7\n";
 	cin >> Programme;
 	cout << "Lancement du programme..." << Programme << "veuillez patientez\n";
-
+	switch (Programme) {
+	case 1: AbonnementTel();
+		break;
+	case 2: CalculCaisse();
+		break;
+	case 1: AbonnementTel();
+		break;
+	case 1: AbonnementTel();
+		break;
+	case 1: AbonnementTel();
+		break;
+	case 1: AbonnementTel();
+		break;
+	case 1: AbonnementTel();
+		break;
+	case 1: AbonnementTel();
+		break;
+	}
 }
