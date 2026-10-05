@@ -7,4 +7,4 @@
 
 
 // message d'acceuille, choix du programme a lancer.
-// une fois le programme fermé propose de relancez un programe, sinon réponse = non alors remerciment et fermeture du programme
+// une fois le programme fermé propose de relancez un programe, sinon réponse = non alors remerciment et fermeture du programme.
